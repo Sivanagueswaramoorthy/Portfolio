@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sivanagu E — Software Developer | React, TypeScript &amp; FastAPI</title>
+    <meta
+      name="description"
+      content="Portfolio of Sivanagu E — Third-year B.Tech IT student (CGPA 7.29) building multi-role full-stack web and Android applications: GeoHub and CarePulse."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' || saved === 'night' ? saved : 'night';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'night');
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body id="top">
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-badge" aria-hidden="true">
+            <i data-lucide="terminal" class="lucide-icon"></i>
+          </span>
+          <span class="brand-text">
+            Sivanagu E
+            <span class="brand-sub">Software Developer</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link" data-nav="about">About</a>
+          <a href="#education" class="nav-link" data-nav="education">Education</a>
+          <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+          <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-controls">
+          <!-- Light / Night Theme Toggle Bar -->
+          <div
+            class="theme-toggle-bar"
+            role="group"
+            aria-label="Color theme switcher"
+          >
+            <span class="toggle-thumb" aria-hidden="true"></span>
+            <button
+              type="button"
+              class="theme-btn"
+              data-theme-choice="light"
+              aria-pressed="false"
+              title="Switch to Light Mode"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <span>Light</span>
+            </button>
+            <button
+              type="button"
+              class="theme-btn"
+              data-theme-choice="night"
+              aria-pressed="true"
+              title="Switch to Night Mode"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              <span>Night</span>
+            </button>
+          </div>
+
+          <a
+            href="./assets/Sivanagu_E_Resume.pdf"
+            download="Sivanagu_E_Resume.pdf"
+            class="btn-resume-sm"
+          >
+            <i data-lucide="file-down" class="lucide-icon"></i>
+            <span>Resume PDF</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" hidden>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a
+          href="./assets/Sivanagu_E_Resume.pdf"
+          download="Sivanagu_E_Resume.pdf"
+          class="btn-resume-sm mobile-resume"
+        >
+          <i data-lucide="file-down" class="lucide-icon"></i>
+          <span>Download Resume PDF</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="about" class="hero-section">
+        <div class="hero-ambient hero-ambient-1" aria-hidden="true"></div>
+        <div class="hero-ambient hero-ambient-2" aria-hidden="true"></div>
+
+        <div class="container hero-container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="availability-pill reveal" style="--delay: 0ms">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <i data-lucide="sparkles" class="lucide-icon"></i>
+                <span>Available for Software Engineering Internships &amp; Full-Stack Roles</span>
+              </div>
+
+              <p class="hero-eyebrow reveal" style="--delay: 70ms" aria-live="polite">
+                <span class="eyebrow-prefix">Core Stack //</span>
+                <span id="tech-typewriter" class="tech-typewriter">React</span><span class="type-cursor" aria-hidden="true"></span>
+              </p>
+
+              <h1 class="hero-title reveal" style="--delay: 140ms">
+                Hi, I&apos;m <span class="hero-name-solid">Sivanagu E</span>.
+                <span class="hero-subtitle">
+                  Engineering reliable, multi-role web &amp; Android systems.
+                </span>
+              </h1>
+
+              <p class="hero-summary reveal" style="--delay: 210ms">
+                Third-year B.Tech Information Technology student (CGPA <strong>7.29</strong>) with
+                a strong foundation in computer science and full-lifecycle product engineering.
+                Independently designed, built, tested, and shipped multi-role applications across
+                web and Android—spanning RBAC architectures, AI health triage, and a
+                <strong>549-test</strong> automated Vitest suite.
+              </p>
+
+              <div class="hero-actions reveal" style="--delay: 280ms">
+                <a href="#projects" class="btn-primary">
+                  <span>Explore GeoHub &amp; CarePulse</span>
+                  <i data-lucide="arrow-right" class="lucide-icon"></i>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary copy-trigger"
+                  data-copy="sivanagu7771@gmail.com"
+                  data-label="Email"
+                >
+                  <i data-lucide="copy" class="lucide-icon"></i>
+                  <span>Copy sivanagu7771@gmail.com</span>
+                </button>
+                <a
+                  href="./assets/Sivanagu_E_Resume.pdf"
+                  download="Sivanagu_E_Resume.pdf"
+                  class="btn-ghost"
+                >
+                  <i data-lucide="download" class="lucide-icon"></i>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+
+              <div class="hero-quick-contact reveal" style="--delay: 340ms">
+                <a href="mailto:sivanagu7771@gmail.com" class="quick-link">
+                  <i data-lucide="mail" class="lucide-icon"></i>
+                  <span>sivanagu7771@gmail.com</span>
+                </a>
+                <span class="dot-sep" aria-hidden="true">&bull;</span>
+                <span class="quick-link">
+                  <i data-lucide="map-pin" class="lucide-icon"></i>
+                  <span>Tamil Nadu, India</span>
+                </span>
+                <span class="dot-sep" aria-hidden="true">&bull;</span>
+                <a
+                  href="https://github.com/Sivanagueswaramoorthy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="quick-link"
+                >
+                  <i data-lucide="github" class="lucide-icon"></i>
+                  <span>GitHub</span>
+                </a>
+                <span class="dot-sep" aria-hidden="true">&bull;</span>
+                <a
+                  href="https://www.linkedin.com/in/sivanagu-e-4b9546340/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="quick-link"
+                >
+                  <i data-lucide="linkedin" class="lucide-icon"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <span class="dot-sep" aria-hidden="true">&bull;</span>
+                <a
+                  href="https://leetcode.com/u/Sivanagueswaramoorthy/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="quick-link"
+                >
+                  <i data-lucide="code-2" class="lucide-icon"></i>
+                  <span>LeetCode</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-portrait-col reveal" style="--delay: 180ms">
+              <div class="portrait-frame">
+                <div class="portrait-inner">
+                  <img
+                    src="./assets/images/sivanagu-portrait.jpg"
+                    alt="Portrait of Sivanagu E"
+                    class="portrait-img"
+                  />
+                  <div class="portrait-overlay">
+                    <div>
+                      <p class="portrait-name">SIVANAGU E</p>
+                      <p class="portrait-location">
+                        <i data-lucide="map-pin" class="lucide-icon"></i>
+                        <span>Tamil Nadu, India</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Proof Metrics -->
+          <div class="metrics-grid">
+            <div class="metric-card reveal" style="--delay: 60ms">
+              <div class="metric-head">
+                <span class="metric-label">Automated Tests</span>
+                <span class="metric-icon"><i data-lucide="check-circle-2" class="lucide-icon"></i></span>
+              </div>
+              <div
+                class="metric-value"
+                data-count="549"
+                data-decimals="0"
+              >
+                549
+              </div>
+              <div class="metric-detail">Vitest suite, 0 regressions</div>
+            </div>
+
+            <div class="metric-card reveal" style="--delay: 120ms">
+              <div class="metric-head">
+                <span class="metric-label">Refactor Scale</span>
+                <span class="metric-icon"><i data-lucide="layers" class="lucide-icon"></i></span>
+              </div>
+              <div
+                class="metric-value"
+                data-count="2600"
+                data-decimals="0"
+                data-suffix=" LOC"
+                data-comma="true"
+              >
+                2,600 LOC
+              </div>
+              <div class="metric-detail">Super-admin modularized</div>
+            </div>
+
+            <div class="metric-card reveal" style="--delay: 180ms">
+              <div class="metric-head">
+                <span class="metric-label">Flagship Systems</span>
+                <span class="metric-icon"><i data-lucide="folder-git-2" class="lucide-icon"></i></span>
+              </div>
+              <div
+                class="metric-value"
+                data-count="2"
+                data-decimals="0"
+              >
+                2
+              </div>
+              <div class="metric-detail">GeoHub &amp; CarePulse</div>
+            </div>
+
+            <div class="metric-card reveal" style="--delay: 240ms">
+              <div class="metric-head">
+                <span class="metric-label">B.Tech IT CGPA</span>
+                <span class="metric-icon"><i data-lucide="graduation-cap" class="lucide-icon"></i></span>
+              </div>
+              <div
+                class="metric-value"
+                data-count="7.29"
+                data-decimals="2"
+              >
+                7.29
+              </div>
+              <div class="metric-detail">2024&ndash;2028 (Ongoing)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Achievements -->
+      <section id="education" class="section-block section-alt">
+        <div class="container edu-grid">
+          <div class="edu-col reveal">
+            <div class="section-head-compact">
+              <p class="section-eyebrow indigo">Academic Background</p>
+              <h2 class="section-title">Education</h2>
+            </div>
+
+            <div class="edu-list">
+              <div class="edu-card edu-featured">
+                <div>
+                  <h3 class="edu-heading">
+                    <i data-lucide="graduation-cap" class="lucide-icon"></i>
+                    <span>B.Tech, Information Technology</span>
+                  </h3>
+                  <p class="edu-school">Bannari Amman Institute of Technology, Sathyamangalam</p>
+                  <p class="edu-period">2024 &ndash; 2028 &bull; Ongoing &bull; Third Year</p>
+                </div>
+                <div class="edu-score-box">
+                  <span class="score-label">CGPA</span>
+                  <span class="score-value">7.29</span>
+                </div>
+              </div>
+
+              <div class="edu-card">
+                <div>
+                  <h3 class="edu-heading">
+                    <i data-lucide="graduation-cap" class="lucide-icon"></i>
+                    <span>HSC (Class 12)</span>
+                  </h3>
+                  <p class="edu-school">Global Matriculation Higher Secondary School, Kangayam</p>
+                  <p class="edu-period">2024</p>
+                </div>
+                <div class="edu-score-box">
+                  <span class="score-label">Score</span>
+                  <span class="score-value">85.3%</span>
+                </div>
+              </div>
+
+              <div class="edu-card">
+                <div>
+                  <h3 class="edu-heading">
+                    <i data-lucide="graduation-cap" class="lucide-icon"></i>
+                    <span>SSLC (Class 10)</span>
+                  </h3>
+                  <p class="edu-school">Global Matriculation Higher Secondary School, Kangayam</p>
+                  <p class="edu-period">2022</p>
+                </div>
+                <div class="edu-score-box">
+                  <span class="score-label">Score</span>
+                  <span class="score-value">79.6%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ach-col reveal">
+            <div class="section-head-compact">
+              <p class="section-eyebrow gold">Verified Highlights</p>
+              <h2 class="section-title">Achievements</h2>
+            </div>
+
+            <div class="ach-list">
+              <div class="ach-card">
+                <span class="ach-badge" aria-hidden="true">
+                  <i data-lucide="award" class="lucide-icon"></i>
+                </span>
+                <p>
+                  Delivered two multi-role, full-stack applications (GeoHub and CarePulse) covering
+                  frontend, authentication, database integration, testing, and deployment.
+                </p>
+              </div>
+              <div class="ach-card">
+                <span class="ach-badge" aria-hidden="true">
+                  <i data-lucide="shield-check" class="lucide-icon"></i>
+                </span>
+                <p>
+                  Sustained a 549-test automated Vitest suite through a large-scale refactor
+                  (including decomposing a 2,600-line view) without regressions.
+                </p>
+              </div>
+              <div class="ach-card">
+                <span class="ach-badge" aria-hidden="true">
+                  <i data-lucide="zap" class="lucide-icon"></i>
+                </span>
+                <p>
+                  Learned and applied multiple stacks (React 19, Kotlin/Jetpack Compose, FastAPI,
+                  TiDB) across projects, demonstrating fast, self-driven engineering.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Skills Section -->
+      <section id="skills" class="section-block">
+        <div class="container">
+          <div class="skills-header reveal">
+            <div>
+              <p class="section-eyebrow gold">Technical Toolkit</p>
+              <h2 class="section-title">Skills Across the Stack</h2>
+            </div>
+
+            <div class="skill-filters" role="group" aria-label="Filter skill categories">
+              <button type="button" class="filter-pill is-active" data-filter="all">All (8)</button>
+              <button type="button" class="filter-pill" data-filter="languages">Languages</button>
+              <button type="button" class="filter-pill" data-filter="frontend">
+                Frontend &amp; Mobile
+              </button>
+              <button type="button" class="filter-pill" data-filter="backend">
+                Backend &amp; APIs
+              </button>
+              <button type="button" class="filter-pill" data-filter="databases">Databases</button>
+              <button type="button" class="filter-pill" data-filter="testing">
+                Testing &amp; Tooling
+              </button>
+              <button type="button" class="filter-pill" data-filter="security">
+                Auth &amp; Security
+              </button>
+              <button type="button" class="filter-pill" data-filter="deployment">Deployment</button>
+              <button type="button" class="filter-pill" data-filter="interests">Focus Areas</button>
+            </div>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal" data-cat="languages">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="code-2" class="lucide-icon"></i></span>
+                <span>Languages</span>
+              </h3>
+              <div class="skill-items">
+                <span>Python</span>
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+                <span>Kotlin</span>
+                <span>SQL</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="frontend">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="smartphone" class="lucide-icon"></i></span>
+                <span>Frontend &amp; Mobile</span>
+              </h3>
+              <div class="skill-items">
+                <span>React.js</span>
+                <span>React 19</span>
+                <span>Vite</span>
+                <span>Tailwind CSS</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Jetpack Compose</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="backend">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="server" class="lucide-icon"></i></span>
+                <span>Backend &amp; APIs</span>
+              </h3>
+              <div class="skill-items">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="databases">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="database" class="lucide-icon"></i></span>
+                <span>Databases</span>
+              </h3>
+              <div class="skill-items">
+                <span>PostgreSQL</span>
+                <span>MySQL</span>
+                <span>Supabase</span>
+                <span>TiDB</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="testing">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="wrench" class="lucide-icon"></i></span>
+                <span>Testing &amp; Tooling</span>
+              </h3>
+              <div class="skill-items">
+                <span>Vitest</span>
+                <span>Postman</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Gradle</span>
+                <span>ngrok</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="security">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="lock" class="lucide-icon"></i></span>
+                <span>Auth &amp; Security</span>
+              </h3>
+              <div class="skill-items">
+                <span>JWT</span>
+                <span>OAuth 2.0</span>
+                <span>Role-Based Access Control (RBAC)</span>
+                <span>Firebase Admin SDK</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="deployment">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="cloud" class="lucide-icon"></i></span>
+                <span>Deployment</span>
+              </h3>
+              <div class="skill-items">
+                <span>Vercel</span>
+                <span>Render</span>
+                <span>Railway</span>
+                <span>Netlify</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal" data-cat="interests">
+              <h3 class="skill-card-head">
+                <span class="skill-icon"><i data-lucide="sparkles" class="lucide-icon"></i></span>
+                <span>Focus Areas</span>
+              </h3>
+              <div class="skill-items">
+                <span>AI-driven software development</span>
+                <span>Problem-solving</span>
+                <span>Full-stack product engineering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Projects: GeoHub & CarePulse ONLY -->
+      <section id="projects" class="section-block section-alt">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-eyebrow indigo">Selected Engineering Work</p>
+            <h2 class="section-title">Flagship Projects: GeoHub &amp; CarePulse</h2>
+            <p class="section-desc">
+              Click either project card below to open its full architecture, engineering metrics,
+              and interactive role-portal workflows.
+            </p>
+          </div>
+
+          <!-- Compact Project Summary Cards (Click to Open Full Details) -->
+          <div class="projects-grid">
+            <!-- Compact Card 1: GeoHub -->
+            <article
+              class="project-summary-card reveal"
+              data-project-open="geohub"
+              tabindex="0"
+              role="button"
+              aria-haspopup="dialog"
+              aria-labelledby="project-geohub"
+            >
+              <div class="summary-card-top">
+                <div class="project-meta-row">
+                  <span class="project-badge">
+                    <i data-lucide="smartphone" class="lucide-icon"></i>
+                    <span>Solo End-to-End &bull; Web + Android</span>
+                  </span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 id="project-geohub" class="project-name">
+                  GeoHub
+                  <span class="project-tagline">
+                    Club Management, Events &amp; Documentation Platform
+                  </span>
+                </h3>
+                <p class="project-ownership">
+                  Personal / Club Project &mdash; Independently designed, built &amp; maintained
+                </p>
+              </div>
+
+              <p class="summary-excerpt">
+                Unified multi-role club platform across Kotlin/Jetpack Compose Android, React 19
+                PWA, Python FastAPI, and TiDB with 6-role RBAC and QR/OTP attendance.
+              </p>
+
+              <div class="summary-highlights">
+                <span>549 Vitest Tests</span>
+                <span>2,600 LOC Refactor</span>
+                <span>6 RBAC Roles</span>
+              </div>
+
+              <div class="summary-card-footer">
+                <div class="tech-pills">
+                  <span>React 19</span>
+                  <span>Kotlin</span>
+                  <span>FastAPI</span>
+                  <span>TiDB</span>
+                </div>
+                <span class="project-open-cta">
+                  <span>Open Full Details</span>
+                  <i data-lucide="arrow-up-right" class="lucide-icon"></i>
+                </span>
+              </div>
+            </article>
+
+            <!-- Compact Card 2: CarePulse -->
+            <article
+              class="project-summary-card reveal"
+              style="--delay: 90ms"
+              data-project-open="carepulse"
+              tabindex="0"
+              role="button"
+              aria-haspopup="dialog"
+              aria-labelledby="project-carepulse"
+            >
+              <div class="summary-card-top">
+                <div class="project-meta-row">
+                  <span class="project-badge">
+                    <i data-lucide="activity" class="lucide-icon"></i>
+                    <span>Frontend Owner &bull; 3-Member Team</span>
+                  </span>
+                  <span class="project-year">2025&ndash;2026</span>
+                </div>
+                <h3 id="project-carepulse" class="project-name">
+                  CarePulse
+                  <span class="project-tagline">
+                    Hospital Management &amp; Patient Guidance System
+                  </span>
+                </h3>
+                <p class="project-ownership">
+                  Team Project &mdash; Mobile-first patient app &amp; 4 role-routed staff portals
+                </p>
+              </div>
+
+              <p class="summary-excerpt">
+                AI health triage assistant, ticket-coded appointment booking, nearby hospital
+                discovery, EMR vault, and live doctor-slot synchronization across 5 portals.
+              </p>
+
+              <div class="summary-highlights">
+                <span>5 Role Portals</span>
+                <span>AI Health Triage</span>
+                <span>Live Slot Sync</span>
+              </div>
+
+              <div class="summary-card-footer">
+                <div class="tech-pills">
+                  <span>React</span>
+                  <span>TypeScript</span>
+                  <span>AI Triage</span>
+                  <span>EMR Vault</span>
+                </div>
+                <span class="project-open-cta">
+                  <span>Open Full Details</span>
+                  <i data-lucide="arrow-up-right" class="lucide-icon"></i>
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Project Details Modal -->
+      <div
+        id="project-modal"
+        class="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-project-heading"
+        hidden
+      >
+        <div class="modal-backdrop" data-modal-close></div>
+        <div class="modal-dialog" role="document">
+          <div class="modal-topbar">
+            <div class="modal-switcher" role="group" aria-label="Switch project details">
+              <button type="button" class="modal-switch-btn" data-modal-switch="geohub">
+                GeoHub
+              </button>
+              <button type="button" class="modal-switch-btn" data-modal-switch="carepulse">
+                CarePulse
+              </button>
+            </div>
+            <button
+              type="button"
+              id="modal-close-btn"
+              class="modal-close-btn"
+              aria-label="Close project details"
+              data-modal-close
+            >
+              <i data-lucide="x" class="lucide-icon"></i>
+            </button>
+          </div>
+
+          <div class="modal-scroll-area">
+            <h2 id="modal-project-heading" class="sr-only">Project Full Details</h2>
+
+            <!-- Full Details: GeoHub -->
+            <div id="modal-detail-geohub" class="modal-project-detail" hidden>
+              <header class="project-header">
+                <div class="project-title-wrap">
+                  <div class="project-meta-row">
+                    <span class="project-badge">
+                      <i data-lucide="smartphone" class="lucide-icon"></i>
+                      <span>Solo End-to-End &bull; Web + Android + API</span>
+                    </span>
+                    <span class="project-year">2026</span>
+                  </div>
+                  <h3 class="project-name">
+                    GeoHub
+                    <span class="project-tagline">
+                      Club Management, Events &amp; Documentation Platform
+                    </span>
+                  </h3>
+                  <p class="project-ownership">
+                    Personal / Club Project &mdash; Independently designed, built &amp; maintained
+                  </p>
+                </div>
+                <span class="verified-chip">Verified Resume Case Study</span>
+              </header>
+
+              <div class="project-body">
+                <div class="project-main">
+                  <p class="project-summary">
+                    Unified multi-role club management platform engineered across native Android,
+                    progressive web app, and FastAPI backend with strict role-permission matrix
+                    (RBAC) access control and QR/OTP event attendance.
+                  </p>
+
+                  <div class="system-flow-box">
+                    <div class="flow-label">
+                      <i data-lucide="layers" class="lucide-icon"></i>
+                      <span>System Architecture</span>
+                    </div>
+                    <p class="flow-text">
+                      Kotlin / Jetpack Compose Android + React 19 TypeScript PWA &rarr; Python
+                      FastAPI + JWT Auth &rarr; TiDB
+                    </p>
+                  </div>
+
+                  <ul class="highlight-list">
+                    <li>
+                      Independently designed, built, and maintained end-to-end across web, native
+                      Android, and backend services.
+                    </li>
+                    <li>
+                      Enforced granular access across 6 distinct user groups through a custom
+                      role-permission matrix (RBAC).
+                    </li>
+                    <li>
+                      Built QR-code and OTP-based event attendance for internal and external events,
+                      restricted to organizer-assigned users.
+                    </li>
+                    <li>
+                      Authored and sustained a <strong>549-test Vitest suite</strong> with zero
+                      regressions through a major UI refactor.
+                    </li>
+                    <li>
+                      Identified a maintainability bottleneck and refactored a
+                      <strong>2,600-line super-admin view</strong> into reusable components and a
+                      custom state hook.
+                    </li>
+                  </ul>
+
+                  <div class="tech-pills">
+                    <span>React 19</span>
+                    <span>TypeScript</span>
+                    <span>Vite</span>
+                    <span>Kotlin</span>
+                    <span>Jetpack Compose</span>
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>JWT</span>
+                    <span>RBAC</span>
+                    <span>TiDB</span>
+                    <span>Vitest</span>
+                  </div>
+                </div>
+
+                <aside class="project-aside">
+                  <div class="mini-metrics">
+                    <div class="mini-metric">
+                      <div class="mini-label">Test Suite</div>
+                      <div class="mini-val">549 Tests</div>
+                      <div class="mini-note">Vitest (0 regressions)</div>
+                    </div>
+                    <div class="mini-metric">
+                      <div class="mini-label">UI Refactor</div>
+                      <div class="mini-val">2,600 LOC</div>
+                      <div class="mini-note">Hooks + components</div>
+                    </div>
+                    <div class="mini-metric">
+                      <div class="mini-label">Clients</div>
+                      <div class="mini-val">Web + App</div>
+                      <div class="mini-note">PWA &amp; Compose</div>
+                    </div>
+                  </div>
+
+                  <div class="role-explorer" data-explorer="geohub">
+                    <div class="explorer-head">
+                      <span class="explorer-title">
+                        <i data-lucide="shield-check" class="lucide-icon"></i>
+                        <span>RBAC Role Matrix Explorer</span>
+                      </span>
+                      <span class="explorer-count">6 roles</span>
+                    </div>
+
+                    <div class="role-tabs" role="tablist" aria-label="GeoHub roles">
+                      <button
+                        type="button"
+                        class="role-tab is-active"
+                        role="tab"
+                        aria-selected="true"
+                        data-target="geo-faculty"
+                      >
+                        Faculty
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="geo-coordinators"
+                      >
+                        Coordinators
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="geo-documentation"
+                      >
+                        Documentation
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="geo-treasurers"
+                      >
+                        Treasurers
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="geo-promotion"
+                      >
+                        Promotion Teams
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="geo-students"
+                      >
+                        Students
+                      </button>
+                    </div>
+
+                    <div class="role-panels">
+                      <div id="geo-faculty" class="role-panel is-active" role="tabpanel">
+                        <div class="panel-role">Faculty</div>
+                        <div class="panel-scope">Oversight &amp; Approvals</div>
+                        <ul>
+                          <li>Role-permission governed review across club activities</li>
+                          <li>Internal &amp; external event oversight</li>
+                          <li>Audit-ready documentation visibility</li>
+                        </ul>
+                      </div>
+                      <div id="geo-coordinators" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Coordinators</div>
+                        <div class="panel-scope">Event Execution &amp; Attendance Scoping</div>
+                        <ul>
+                          <li>Create and manage internal/external club events</li>
+                          <li>Restrict QR-code &amp; OTP attendance to organizer-assigned users</li>
+                          <li>Coordinate cross-team workflows</li>
+                        </ul>
+                      </div>
+                      <div id="geo-documentation" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Documentation</div>
+                        <div class="panel-scope">Records &amp; Reporting</div>
+                        <ul>
+                          <li>Structured event &amp; club documentation workflows</li>
+                          <li>Permission-scoped archival access via RBAC</li>
+                        </ul>
+                      </div>
+                      <div id="geo-treasurers" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Treasurers</div>
+                        <div class="panel-scope">Club Finance Permissions</div>
+                        <ul>
+                          <li>Dedicated RBAC role boundaries for treasurer operations</li>
+                          <li>Isolated financial permission controls</li>
+                        </ul>
+                      </div>
+                      <div id="geo-promotion" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Promotion Teams</div>
+                        <div class="panel-scope">Outreach &amp; Visibility</div>
+                        <ul>
+                          <li>Event promotion workflows scoped by role matrix</li>
+                          <li>Coordinated campaign status tracking</li>
+                        </ul>
+                      </div>
+                      <div id="geo-students" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Students</div>
+                        <div class="panel-scope">Web PWA &amp; Native Android App</div>
+                        <ul>
+                          <li>QR-code &amp; OTP event attendance check-in</li>
+                          <li>Access via React 19 PWA or Kotlin/Jetpack Compose client</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </aside>
+              </div>
+            </div>
+
+            <!-- Full Details: CarePulse -->
+            <div id="modal-detail-carepulse" class="modal-project-detail" hidden>
+              <header class="project-header">
+                <div class="project-title-wrap">
+                  <div class="project-meta-row">
+                    <span class="project-badge">
+                    <i data-lucide="activity" class="lucide-icon"></i>
+                    <span>Frontend Owner &bull; 3-Member Team</span>
+                  </span>
+                    <span class="project-year">2025&ndash;2026</span>
+                  </div>
+                  <h3 class="project-name">
+                    CarePulse
+                    <span class="project-tagline">
+                      Hospital Management &amp; Patient Guidance System
+                    </span>
+                  </h3>
+                  <p class="project-ownership">
+                    Team Project (3 members) &mdash; Owned frontend across patient app &amp; 4
+                    staff/admin portals
+                  </p>
+                </div>
+                <span class="verified-chip">Verified Resume Case Study</span>
+              </header>
+
+              <div class="project-body">
+                <div class="project-main">
+                  <p class="project-summary">
+                    Mobile-first patient guidance app and unified multi-portal hospital management
+                    platform featuring an AI health triage assistant, appointment ticket booking,
+                    nearby hospital discovery, an EMR vault, and real-time doctor-slot
+                    synchronization.
+                  </p>
+
+                  <div class="system-flow-box">
+                    <div class="flow-label">
+                      <i data-lucide="layers" class="lucide-icon"></i>
+                      <span>System Architecture</span>
+                    </div>
+                    <p class="flow-text">
+                      Mobile-First Patient App + 4 Role-Routed Staff Portals (React + TypeScript)
+                      &harr; Unified Staff Auth &amp; Slot APIs
+                    </p>
+                  </div>
+
+                  <ul class="highlight-list">
+                    <li>
+                      Owned frontend architecture and implementation for a mobile-first patient app
+                      plus 4 distinct role-based portals.
+                    </li>
+                    <li>
+                      Built an <strong>AI health triage assistant</strong> to guide patients, paired
+                      with appointment booking with ticket codes, nearby hospital discovery, and an
+                      electronic medical records (EMR) vault.
+                    </li>
+                    <li>
+                      Implemented unified staff authentication with automatic role-based routing to
+                      the right hospital-specific portal.
+                    </li>
+                    <li>
+                      Engineered receptionist token-management workflows by time slot and integrated
+                      live doctor-slot updates into the patient app.
+                    </li>
+                    <li>
+                      Collaborated closely across a 3-person team on API integration, testing,
+                      debugging, and user-centered workflows.
+                    </li>
+                  </ul>
+
+                  <div class="tech-pills">
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>Tailwind CSS</span>
+                    <span>AI Health Triage</span>
+                    <span>REST APIs</span>
+                    <span>Role-Based Routing</span>
+                    <span>EMR Vault</span>
+                  </div>
+                </div>
+
+                <aside class="project-aside">
+                  <div class="mini-metrics">
+                    <div class="mini-metric">
+                      <div class="mini-label">User Surfaces</div>
+                      <div class="mini-val">5 Portals</div>
+                      <div class="mini-note">Patient + 4 Staff views</div>
+                    </div>
+                    <div class="mini-metric">
+                      <div class="mini-label">AI Feature</div>
+                      <div class="mini-val">Health Triage</div>
+                      <div class="mini-note">Guided patient intake</div>
+                    </div>
+                    <div class="mini-metric">
+                      <div class="mini-label">Core Sync</div>
+                      <div class="mini-val">Live Slots</div>
+                      <div class="mini-note">Tokens &harr; Patient app</div>
+                    </div>
+                  </div>
+
+                  <div class="role-explorer" data-explorer="carepulse">
+                    <div class="explorer-head">
+                      <span class="explorer-title">
+                        <i data-lucide="users" class="lucide-icon"></i>
+                        <span>Multi-Portal Workflow Explorer</span>
+                      </span>
+                      <span class="explorer-count">5 portals</span>
+                    </div>
+
+                    <div class="role-tabs" role="tablist" aria-label="CarePulse roles">
+                      <button
+                        type="button"
+                        class="role-tab is-active"
+                        role="tab"
+                        aria-selected="true"
+                        data-target="care-patient"
+                      >
+                        Patient App
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="care-receptionist"
+                      >
+                        Receptionist
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="care-doctor"
+                      >
+                        Doctor
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="care-hospital-admin"
+                      >
+                        Hospital Admin
+                      </button>
+                      <button
+                        type="button"
+                        class="role-tab"
+                        role="tab"
+                        aria-selected="false"
+                        data-target="care-super-admin"
+                      >
+                        Super Admin
+                      </button>
+                    </div>
+
+                    <div class="role-panels">
+                      <div id="care-patient" class="role-panel is-active" role="tabpanel">
+                        <div class="panel-role">Patient App</div>
+                        <div class="panel-scope">Mobile-First Guidance &amp; Booking</div>
+                        <ul>
+                          <li>AI health triage assistant for symptom guidance</li>
+                          <li>Appointment booking with generated ticket codes</li>
+                          <li>Nearby hospital discovery &amp; Electronic Medical Records (EMR) vault</li>
+                          <li>Live doctor-slot visibility</li>
+                        </ul>
+                      </div>
+                      <div id="care-receptionist" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Receptionist</div>
+                        <div class="panel-scope">Front-Desk Token Workflows</div>
+                        <ul>
+                          <li>Time-slot token management workflows</li>
+                          <li>Real-time queue coordination with doctor availability</li>
+                        </ul>
+                      </div>
+                      <div id="care-doctor" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Doctor</div>
+                        <div class="panel-scope">Clinical Schedule &amp; Live Slots</div>
+                        <ul>
+                          <li>Unified staff login routed directly to doctor workspace</li>
+                          <li>Live doctor-slot updates synced straight to patient booking</li>
+                        </ul>
+                      </div>
+                      <div id="care-hospital-admin" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Hospital Admin</div>
+                        <div class="panel-scope">Hospital-Specific Operations</div>
+                        <ul>
+                          <li>Hospital-scoped portal routed via unified staff auth</li>
+                          <li>Department &amp; staff workflow oversight</li>
+                        </ul>
+                      </div>
+                      <div id="care-super-admin" class="role-panel" role="tabpanel" hidden>
+                        <div class="panel-role">Super Admin</div>
+                        <div class="panel-scope">System-Wide Governance</div>
+                        <ul>
+                          <li>Top-level multi-hospital administrative routing</li>
+                          <li>End-to-end platform supervision</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-intro">
+            <p class="section-eyebrow indigo">Get In Touch</p>
+            <h2 class="section-title">Let&apos;s build reliable software together.</h2>
+            <p class="contact-desc">
+              Open to software developer internships and full-stack opportunities across React,
+              TypeScript, Python/FastAPI, and Android (Kotlin/Jetpack Compose).
+            </p>
+            <div class="social-row">
+              <a
+                href="https://github.com/Sivanagueswaramoorthy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip social-link"
+              >
+                <i data-lucide="github" class="lucide-icon"></i>
+                <span>GitHub</span>
+                <i data-lucide="arrow-up-right" class="lucide-icon"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sivanagu-e-4b9546340/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip social-link"
+              >
+                <i data-lucide="linkedin" class="lucide-icon"></i>
+                <span>LinkedIn</span>
+                <i data-lucide="arrow-up-right" class="lucide-icon"></i>
+              </a>
+              <a
+                href="https://leetcode.com/u/Sivanagueswaramoorthy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip social-link"
+              >
+                <i data-lucide="code-2" class="lucide-icon"></i>
+                <span>LeetCode</span>
+                <i data-lucide="arrow-up-right" class="lucide-icon"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-card-premium">
+              <div class="contact-card-left">
+                <span class="contact-icon-badge" aria-hidden="true">
+                  <i data-lucide="mail" class="lucide-icon"></i>
+                </span>
+                <div class="contact-card-meta">
+                  <span class="contact-card-kicker">Direct Email</span>
+                  <a href="mailto:sivanagu7771@gmail.com" class="contact-card-value">
+                    sivanagu7771@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="pill-action copy-trigger"
+                data-copy="sivanagu7771@gmail.com"
+                data-label="Email"
+                aria-label="Copy email address"
+              >
+                <i data-lucide="copy" class="lucide-icon"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="contact-card-premium">
+              <div class="contact-card-left">
+                <span class="contact-icon-badge" aria-hidden="true">
+                  <i data-lucide="map-pin" class="lucide-icon"></i>
+                </span>
+                <div class="contact-card-meta">
+                  <span class="contact-card-kicker">Location</span>
+                  <span class="contact-card-value">Tamil Nadu, India</span>
+                </div>
+              </div>
+              <span class="status-chip-live">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>Open to Roles</span>
+              </span>
+            </div>
+
+            <form id="quick-message-form" class="quick-message-form" novalidate>
+              <label for="quick-msg-input" class="sr-only">Write a quick message</label>
+              <input
+                id="quick-msg-input"
+                type="text"
+                class="quick-msg-input"
+                placeholder="Write a quick message or opportunity..."
+                autocomplete="off"
+              />
+              <button type="submit" class="quick-send-btn">
+                <i data-lucide="send" class="lucide-icon"></i>
+                <span>Send</span>
+              </button>
+            </form>
+
+            <a
+              href="./assets/Sivanagu_E_Resume.pdf"
+              download="Sivanagu_E_Resume.pdf"
+              class="btn-primary btn-full"
+            >
+              <i data-lucide="file-down" class="lucide-icon"></i>
+              <span>Download Resume PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 SIVANAGU E &bull; B.Tech IT (CGPA 7.29)</span>
+          <span>Projects featured: GeoHub &amp; CarePulse</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+      <i data-lucide="arrow-up" class="lucide-icon"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
