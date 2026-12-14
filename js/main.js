@@ -356,14 +356,21 @@
   });
 
   /* ------------------------------------------------------------------------
-     8. Letter-Wise Linear Tech Stack Animation (One by One)
+     8. Letter-Wise Linear Tech Stack Animation (One by One, Per-Tech Color)
      ------------------------------------------------------------------------ */
   const typewriterEl = document.getElementById('tech-typewriter');
-  const techItems = ['React', 'TypeScript', 'Python', 'FastAPI', 'Kotlin & Jetpack Compose'];
+  const eyebrowEl = typewriterEl ? typewriterEl.closest('.hero-eyebrow') : null;
+  const techItems = [
+    { key: 'react', label: 'React' },
+    { key: 'typescript', label: 'TypeScript' },
+    { key: 'python', label: 'Python' },
+    { key: 'fastapi', label: 'FastAPI' },
+    { key: 'kotlin', label: 'Kotlin & Jetpack Compose' },
+  ];
 
   if (typewriterEl) {
     if (prefersReducedMotion) {
-      typewriterEl.textContent = techItems.join(' • ');
+      typewriterEl.textContent = techItems.map((t) => t.label).join(' • ');
     } else {
       let itemIndex = 0;
       let charIndex = 0;
@@ -375,11 +382,15 @@
       const GAP_MS = 260;
 
       function stepTypewriter() {
-        const currentWord = techItems[itemIndex];
+        const currentItem = techItems[itemIndex];
+        const currentWord = currentItem.label;
 
         if (!deleting) {
           if (charIndex === 0) {
             typewriterEl.textContent = '';
+            if (eyebrowEl) {
+              eyebrowEl.setAttribute('data-tech', currentItem.key);
+            }
           }
           const span = document.createElement('span');
           span.className = 'type-char';
